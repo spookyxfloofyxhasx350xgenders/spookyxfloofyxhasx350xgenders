@@ -9,9 +9,9 @@
 
 <img width="400" height="44" alt="image" src="https://github.com/user-attachments/assets/19660849-dbab-446f-ae6d-13a68b3834af" />
 
-. .┊ ◟﹫ Name : toxicity/pro-chan /spookyfloofy/ floofy-kun/spooky-kun, chan, san, ect
+. .┊ ◟﹫ Name : Allen, mob, Pro-chan, whatever yk me as anyway
 
-. .┊﹒𐐪 Age :15-21 (this is due to alters, were an undiagnosed system)
+. .┊﹒𐐪 Age :15
 
 <img width="400" height="44" alt="image" src="https://github.com/user-attachments/assets/33447c92-8845-4877-8e43-f492840c24ca" />
 
@@ -32,12 +32,14 @@
 <img width="400" height="44" alt="image" src="https://github.com/user-attachments/assets/316b8624-5822-4f70-9fd7-9332875600d6" />
 
 
-. .┊ ◟﹫ Extra : hi hi! i wont bite dont worry, i love making friends and joybaiting!! i hope i can make a diference and a put a smile on ur face, pls be nice to me and ill be nice to you too!!!!! um i dunno what to put here heh- bazinga i guess.
+. .┊ ◟﹫ Extra : hi hi! i wont bite dont worry, i try to be kind to everyone and im rather silly. i am PRO COPING. which means i belive u gotta do whatever u can to cope if it DOESNT HURT ANYONE. yes, that includes darkshipping and i think that yes, the internet will never be a safe space, but at least try to keep what you do appropriate. dont hurt anyone 
+
+im 15 so i do not yet have a fully formed opinion on fiction vs reality bullshet, so please dont attack me. 
 
 Side note:
-I AM MENTALLY ILL. Due to this i struggle a lot with certian things, i wont go into details as it is private but its IMPORTANT to note that i have,(undiagnosed) DID, autisim, anxiety, OCD, depression, and TT so pls be patieint! 
+I AM MENTALLY ILL AND A MINOR.
+dont expect me to be some morally flawless being who does no wrong/can solve ur problems. ive never been in any online controversies and hold me accountable but still, please be patient and forgiving. 
 
-i am also a fiction kin of shigeo kageyama, he is also one of our alters, my f/o is teruki hanazawa (who i ship with shigeo). doubles can int :)
 
 SIDE NOTE 2: i do not "owe" you or anyone "proof" or an explanation of personal disorders. i can provide an explanation for things im NOT diagnosed with, but i likely wont be sharing much bc theres no point arguing with a stranger online about what i am, i know what i am so why should i care what they think?  i am also well aware that not everyone online will "cater" to my triggers, thats not how the internet works. so i can and will just close the tab when its needed. just be nice...its not that deep...
 

@@ -32,7 +32,22 @@
 <img width="400" height="44" alt="image" src="https://github.com/user-attachments/assets/316b8624-5822-4f70-9fd7-9332875600d6" />
 
 
-. .┊ ◟﹫ Extra : hi hi! i wont bite dont worry, i try to be kind to everyone and im rather silly. i am PRO COPING. which means i belive u gotta do whatever u can to cope if it DOESNT HURT ANYONE. yes, that includes darkshipping and i think that yes, the internet will never be a safe space, but at least try to keep what you do appropriate. dont hurt anyone 
+. .┊ ◟﹫ Extra : hi hi! i wont bite dont worry, i try to be kind to everyone and im rather silly. 
+
+i no longer associate *heavily* with the shipping discourse, darkshipping, and proshipping communities aside from having friends and allys in there. i do consider myself to be a part of the general "group" by the "protree" since i still dgaf what people ship, but im well aware that fiction can affect reality and exposure to mature/taboo themes in fiction can be harmfull.
+BUT at the same time, i know and belive that that enjoying dark or taboo themes in fiction does not mean someone supports or practices those things in the real world, it can be helpfull as a coping mechanism, and that it doesnt have to be censored, but kept out of reach for young, vulnerable, and sensitive internet users.
+
+widespread explicit content on the internet reshapes social norms around sex and relationships and carries intense mental health risks, especially for children and teens whose brains and views of intimacy are still forming, so of course NSFW content should not be available to minors, the thing is darkshipping isn't inherently sexual just like any other shipping type. 
+
+i think that people have a right to create, consume, and desire darkshipping content. i dont have control over what other people do. people post darkship stuff all the time without even knowing it. ships like bakudeku, mizisua, ivantill, toxci yuri and toxci yaoi are all darkships. yet millions of minors enjoy those media. (im not gonna get into the fact that teens are getting into mature or even 18+ media since thats a whole other bag of worms but anyway) these are all examples of darkshipping, yet nothing bad has come about it. thats what most of darkshipping is, and any other ones are the small minority that are made up of mostly victims and children using fiction to cope and project. so most darkshipping content, so long as it is SFW, doesnt need to be cencored. just put a warning that taboo themes and topics will be discussed IF there even extreeme themes to begin with. 
+ even if you do warn, the internet will never be a safe place
+ 
+i dont like most darkships, but it doesnt affect me because I DONT FUCKING CARE
+i have a life outside the screen, it doesnt affect me AT ALL gng :sob: 
+why should i have any thoughts about this crap if i dont even do it? it actually doesnt matter. this is one big nothing burger. people are DYING.
+this is the whitest thing ive ever done btw/silly
+like it doesnt matter, i PROMISE 🥺
+/silly
 
 im 15 so i do not yet have a fully formed opinion on fiction vs reality bullshet, so please dont attack me. 
 
@@ -41,7 +56,13 @@ I AM MENTALLY ILL AND A MINOR.
 dont expect me to be some morally flawless being who does no wrong/can solve ur problems. ive never been in any online controversies and hold me accountable but still, please be patient and forgiving. 
 
 
-SIDE NOTE 2: i do not "owe" you or anyone "proof" or an explanation of personal disorders. i can provide an explanation for things im NOT diagnosed with, but i likely wont be sharing much bc theres no point arguing with a stranger online about what i am, i know what i am so why should i care what they think?  i am also well aware that not everyone online will "cater" to my triggers, thats not how the internet works. so i can and will just close the tab when its needed. just be nice...its not that deep...
+also, about my DID and diagnosis status:
+to quote from my attabook reply
+"s been a while since i checked my github and i CRINGED looking at it oh my days... yeah no i do not have self diagnosed DID and14 year old me was jst trying to feel special and cope by playing pretend. i do still likley have DID, and i have been to a specialised licsensed professional to seek help and we are working on a diagnosis. they do reckon i have it, but not the glorified tiktok version. its taken a while for me to admit to myself that i was HEAVILY exaggerating my ""alters"" to cope, but its not like they dont exist at all."  
+
+i fit the critera for DID so far (aside fron age) and i have spoken to SEVERAL liscensed professionals which all think i have it, but i was just lying to myself. oh my life is still being fucking ruined by it though, it sucks to live with and i want out of my brain right this second
+
+thanks for all the advice ive gotten
 
    ╰─────────────  ✦ ⁺.
 ⧣₊˚﹒✦₊  ⧣₊˚  𓂃★    ⸝⸝ ⧣₊˚﹒✦₊  ⧣₊˚
